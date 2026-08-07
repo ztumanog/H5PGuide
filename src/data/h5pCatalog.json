@@ -1,0 +1,972 @@
+{
+  "arScavenger": {
+    "title_tr": "AR Avcısı",
+    "title_en": "AR Scavenger",
+    "category": "exploration",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "informationWall": {
+    "title_tr": "Bilgi Duvarı",
+    "title_en": "Information Wall",
+    "category": "presentation",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "cornellNotes": {
+    "title_tr": "Cornell Notları",
+    "title_en": "Cornell Notes",
+    "category": "note-taking",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "documentationTool": {
+    "title_tr": "Dokümantasyon Aracı",
+    "title_en": "Documentation Tool",
+    "category": "production",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "iframeEmbedder": {
+    "title_tr": "Iframe Yerleştirici",
+    "title_en": "Iframe Embedder",
+    "category": "embed",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "kewarCode": {
+    "title_tr": "KewAr Kodu",
+    "title_en": "KewAr Code",
+    "category": "interactive",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "audio": {
+    "title_tr": "Ses",
+    "title_en": "Audio",
+    "category": "media",
+    "media": [
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "audioRecorder": {
+    "title_tr": "Ses Kaydedici",
+    "title_en": "Audio Recorder",
+    "category": "production",
+    "media": [
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": false,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "structureStrips": {
+    "title_tr": "Yapı Şeritleri",
+    "title_en": "Structure Strips",
+    "category": "organizing",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "agamotto": {
+    "title_tr": "Agamotto",
+    "title_en": "Agamotto",
+    "category": "exploration",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "accordion": {
+    "title_tr": "Akordeon",
+    "title_en": "Accordion",
+    "category": "presentation",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "guessTheAnswer": {
+    "title_tr": "Cevabı Tahmin Et",
+    "title_en": "Guess the Answer",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "imageHotspots": {
+    "title_tr": "Görsel Noktalar",
+    "title_en": "Image Hotspots",
+    "category": "exploration",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "imageSlider": {
+    "title_tr": "Görsel Kaydırıcı",
+    "title_en": "Image Slider",
+    "category": "presentation",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "imageJuxtaposition": {
+    "title_tr": "Görsel Yan Yana",
+    "title_en": "Image Juxtaposition",
+    "category": "analysis",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "chart": {
+    "title_tr": "Grafik",
+    "title_en": "Chart",
+    "category": "analysis",
+    "media": [
+      "data"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "dialogCards": {
+    "title_tr": "İletişim Kartları",
+    "title_en": "Dialog Cards",
+    "category": "gorsel",
+    "media": [
+      "image",
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "interaction": [
+      "card-flip"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "accessibility": true,
+    "difficulty": 1,
+    "exportReady": true,
+    "recommendationReady": true
+  },
+  "collage": {
+    "title_tr": "Kolaj",
+    "title_en": "Collage",
+    "category": "creative",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "adventCalendar": {
+    "title_tr": "Advent Takvimi",
+    "title_en": "Advent Calendar",
+    "category": "practice",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "timeline": {
+    "title_tr": "Zaman Çizelgesi",
+    "title_en": "Timeline",
+    "category": "presentation",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "questionnaire": {
+    "title_tr": "Anket",
+    "title_en": "Questionnaire",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "arithmeticQuiz": {
+    "title_tr": "Aritmetik Quiz",
+    "title_en": "Arithmetic Quiz",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "flashCards": {
+    "title_tr": "Ezber Kartları",
+    "title_en": "Flash Cards",
+    "category": "practice",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "fillInTheBlanks": {
+    "title_tr": "Boşluk Doldurma",
+    "title_en": "Fill in the Blanks",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "crossword": {
+    "title_tr": "Çengel Bulmaca",
+    "title_en": "Crossword",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "findMultipleHotspots": {
+    "title_tr": "Birden Fazla Noktayı Bul",
+    "title_en": "Find Multiple Hotspots",
+    "category": "assessment",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "multipleChoice": {
+    "title_tr": "Çoktan Seçmeli",
+    "title_en": "Multiple Choice",
+    "category": "assessment",
+    "media": [
+      "text",
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "essay": {
+    "title_tr": "Deneme",
+    "title_en": "Essay",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Analiz"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 3,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "dictation": {
+    "title_tr": "Dikte",
+    "title_en": "Dictation",
+    "category": "assessment",
+    "media": [
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": false,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "trueFalse": {
+    "title_tr": "Doğru Yanlış",
+    "title_en": "True/False",
+    "category": "assessment",
+    "media": [
+      "text",
+      "image",
+      "video"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "findTheHotspot": {
+    "title_tr": "Noktayı Bul",
+    "title_en": "Find the Hotspot",
+    "category": "assessment",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "advancedFillInTheBlanks": {
+    "title_tr": "Gelişmiş Boşluk Doldurma",
+    "title_en": "Advanced Fill in the Blanks",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Analiz"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "imagePairing": {
+    "title_tr": "Görsel Eşleme",
+    "title_en": "Image Pairing",
+    "category": "practice",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "imageSequencing": {
+    "title_tr": "Görsel Sıralama",
+    "title_en": "Image Sequencing",
+    "category": "assessment",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "memoryGame": {
+    "title_tr": "Hafıza Oyunu",
+    "title_en": "Memory Game",
+    "category": "practice",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "speakTheWordsSet": {
+    "title_tr": "Kelimeleri Söyle Seti",
+    "title_en": "Speak the Words Set",
+    "category": "practice",
+    "media": [
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": false,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "findTheWords": {
+    "title_tr": "Kelimeleri Bul",
+    "title_en": "Find the Words",
+    "category": "practice",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "markTheWords": {
+    "title_tr": "Kelimeleri İşaretle",
+    "title_en": "Mark the Words",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "speakTheWords": {
+    "title_tr": "Kelimeleri Söyle",
+    "title_en": "Speak the Words",
+    "category": "practice",
+    "media": [
+      "audio"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": false,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "dragTheWords": {
+    "title_tr": "Kelime Sürükle",
+    "title_en": "Drag the Words",
+    "category": "practice",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "personalityQuiz": {
+    "title_tr": "Kişilik Testi",
+    "title_en": "Personality Quiz",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "summary": {
+    "title_tr": "Özet",
+    "title_en": "Summary",
+    "category": "practice",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "sortTheParagraphs": {
+    "title_tr": "Paragrafları Sırala",
+    "title_en": "Sort the Paragraphs",
+    "category": "analysis",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Analiz"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "questionSet": {
+    "title_tr": "Soru Seti",
+    "title_en": "Question Set",
+    "category": "assessment",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "dragAndDrop": {
+    "title_tr": "Sürükle ve Bırak",
+    "title_en": "Drag & Drop",
+    "category": "practice",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama",
+      "Anlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 3,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "singleChoiceSet": {
+    "title_tr": "Tek Seçmeli Set",
+    "title_en": "Single Choice Set",
+    "category": "assessment",
+    "media": [
+      "text",
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "branchingScenario": {
+    "title_tr": "Dallanma Senaryosu",
+    "title_en": "Branching Scenario",
+    "category": "complex",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Uygulama"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 3,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "coursePresentation": {
+    "title_tr": "Kurs Sunumu",
+    "title_en": "Course Presentation",
+    "category": "presentation",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "interactiveBook": {
+    "title_tr": "Etkileşimli Kitap",
+    "title_en": "Interactive Book",
+    "category": "complex",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 3,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "interactiveVideo": {
+    "title_tr": "Etkileşimli Video",
+    "title_en": "Interactive Video",
+    "category": "complex",
+    "media": [
+      "video"
+    ],
+    "bloom": [
+      "Uygulama",
+      "Analiz",
+      "Degerlendirme"
+    ],
+    "assessment": true,
+    "feedback": true,
+    "xapi": true,
+    "difficulty": 3,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "impressivePresentation": {
+    "title_tr": "Etkileyici Sunum",
+    "title_en": "Impressive Presentation",
+    "category": "presentation",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "virtualTour360": {
+    "title_tr": "360 Sanal Tur",
+    "title_en": "Virtual Tour 360",
+    "category": "exploration",
+    "media": [
+      "image"
+    ],
+    "bloom": [
+      "Anlama"
+    ],
+    "assessment": false,
+    "feedback": true,
+    "xapi": false,
+    "difficulty": 2,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  },
+  "column": {
+    "title_tr": "Sütun",
+    "title_en": "Column",
+    "category": "presentation",
+    "media": [
+      "text"
+    ],
+    "bloom": [
+      "Hatirlama"
+    ],
+    "assessment": false,
+    "feedback": false,
+    "xapi": false,
+    "difficulty": 1,
+    "accessibility": true,
+    "exportReady": false,
+    "recommendationReady": true
+  }
+}

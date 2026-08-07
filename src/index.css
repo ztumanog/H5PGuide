@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Veya Tailwind v3 kullanıyorsanız varsayılan hali: */
+/*
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+*/
